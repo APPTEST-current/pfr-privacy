@@ -7,9 +7,14 @@ This folder contains the public privacy policy page for the **PFR_cr** iPad app.
 - `index.html` — privacy policy page (the GitHub Pages entry point)
 - `.nojekyll` — keeps GitHub Pages from running Jekyll on this static folder
 
-## Publish on GitHub Pages
+## Published on GitHub Pages
 
-1. Create a **public** GitHub repository (suggested name: `pfr-privacy`).
+- Public URL: **https://apptest-current.github.io/pfr-privacy/**
+- Repository: https://github.com/APPTEST-current/pfr-privacy
+- Status: published 2026-12-21 from `main` branch root.
+
+If it needs to be recreated:
+1. Create a **public** GitHub repository named `pfr-privacy`.
 2. Upload the contents of this folder to the repository root on the `main` branch.
 3. In the repository: **Settings → Pages → Build and deployment → Source: Deploy from a branch**, select `main` and `/(root)`, then save.
 4. Wait a few minutes; the public URL will be:
